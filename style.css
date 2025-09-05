@@ -1,0 +1,63 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+h2 {
+  color: rgba(49, 39, 26, 0.699);
+  padding: 0px 0px 5px 0px;
+  font-size: medium;
+}
+body {
+  background-color: rgb(243, 234, 234);
+}
+body {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 300;
+}
+p {
+  padding: 0px 0px 30px 0px;
+  font-family: "Lato", sans-serif;
+}
+div {
+  margin-top: 50px;
+  margin-left: 20px;
+}
+body {
+  padding: 2em;
+  margin: 1em;
+}
+header {
+  margin: 1em;
+}
+h1,
+h2 {
+  color: rgba(108, 80, 80, 0.716);
+  font-family: "Pacifico", cursive;
+  text-align: center;
+  font-size: 3em;
+}
+
+.boks {
+  border: 2px solid #434031;
+  padding: 16px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  margin: 16px 0;
+}
+img {
+  margin: 20px 0px;
+}
+dl,
+dt,
+dd,
+title {
+  font-family: "Lato", sans-serif;
+}
